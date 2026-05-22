@@ -1,0 +1,33 @@
+Logs:
+Hostname: CyberWardenNet
+IP Address: 10.12.22.99
+
+User Activity Logs:
+help
+ip a
+ip route
+hostname -I
+ping <target>
+traceroute <target>
+netstat -tulnp
+nslookup <target>
+dig <target>
+nmap <target>
+namap -sV <target>
+nmap -sV <target>
+nmap -A <target>
+arp-scan --localnet
+sudo arp-scan --localnet
+tcpdump -i <interface>
+curl <website>
+nc <ip> <port>
+whois <ip>
+ls
+cat <filename>
+wget <filename>
+cat activity_log.txt
+cat activity_real.txt
+cat activity_10_log.txt
+wget activity_log.txt
+wget activity_real.txt
+wget activity_10_log.txt
